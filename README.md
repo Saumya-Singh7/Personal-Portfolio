@@ -1,20 +1,20 @@
-# Portfolio
+# Saumya Singh — Portfolio
 
-A simple React and Tailwind CSS portfolio. The home page links to About, Skills, Projects and Contact sections.
+A responsive, animated portfolio built with React, TypeScript, Vite, Tailwind CSS, Framer Motion and Lucide icons.
 
-## Start the site
+## Run locally
 
 ```sh
 npm install
 npm run dev
 ```
 
-## Make it yours
+Create a production build with `npm run build`.
 
-- Edit your details and projects in `src/data.ts`.
-- Put your PNG portrait at `public/profile-photo.png`.
-- Edit the hero in `src/components/Hero.tsx`.
-- Edit other sections in `src/App.tsx`.
-- Use Tailwind classes to change spacing, colors and layout.
+## Personalize
 
-Tailwind is installed with the Vite plugin. Its small CSS entry is `src/styles.css`.
+- Edit contact details and project descriptions, technologies, and URLs in `src/config.ts`.
+- Add a portrait at `public/images/saumya-portrait.jpg`, then set `profile.portrait` to `/images/saumya-portrait.jpg` in `src/config.ts`.
+- Achievement values and social links can be added in the same config file.
+
+The contact form opens a prefilled email in the visitor’s email app. It does not send data to a server.
